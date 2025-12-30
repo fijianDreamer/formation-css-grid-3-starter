@@ -8,3 +8,80 @@
     1. rows are either 50px or 1fr 
     2. columns are all 1fr 
 */
+/* write your styles here 
+  1. up to 500px → 7 rows, 1 column
+    1. rows are either 60px or 1fr 
+  2. up to 700px → 5 rows, 4 columns
+    1. rows are either 60px, 100px, or 1fr 
+    2. columns are 1fr 
+  3. greater than 700px → 4 rows, 4 columns
+    1. rows are either 50px or 1fr 
+    2. columns are all 1fr 
+*/
+.container {
+  display: grid;
+  grid-template-rowss: 50px repeat(2, 1fr) 50px;
+  grid-template-areas:
+    "header menu menu menu"
+    "hero hero hero hero"
+    "main main image extra"
+    "footer footer footer footer";
+}
+
+.main {
+  grid-area: main;
+}
+
+.menu {
+  grid-area: menu;
+}
+
+.header {
+  grid-area: header;
+}
+
+.image {
+  grid-area: image;
+}
+
+.hero {
+  grid-area: hero;
+}
+
+.footer {
+  grid-area: footer;
+}
+
+.extra {
+  grid-area: extra;
+}
+/*  3. greater than 700px → 4 rows, 4 columns
+    1. rows are either 50px or 1fr 
+    2. columns are all 1fr */
+@media screen and (max-width: 700px) {
+  .container {
+    grid-template-rows: 60px repeat(2, 1fr) 100px 1fr;
+    grid-template-areas:
+      "header header header header"
+      "hero hero hero hero"
+      "menu main main main"
+      "menu footer footer footer"
+      "menu extra extra image";
+  }
+}
+/*1. up to 500px → 7 rows, 1 column
+    1. rows are either 60px or 1fr 
+ */
+@media screen and (max-width: 500px) {
+  .container {
+    grid-template-rows: 60px repeat(5, 1fr) 60px;
+    grid-template-areas:
+      "header"
+      "menu"
+      "hero"
+      "main"
+      "footer"
+      "extra"
+      "image";
+  }
+}
