@@ -1,0 +1,10 @@
+/* write your styles here 
+  1. up to 500px → 7 rows, 1 column
+    1. rows are either 60px or 1fr 
+  2. up to 700px → 5 rows, 4 columns
+    1. rows are either 60px, 100px, or 1fr 
+    2. columns are 1fr 
+  3. greater than 700px → 4 rows, 4 columns
+    1. rows are either 50px or 1fr 
+    2. columns are all 1fr 
+*/
